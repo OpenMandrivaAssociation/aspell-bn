@@ -11,10 +11,10 @@
 Summary:	%{languageenglazy} files for aspell
 Name:		aspell-%{languagecode}
 Version:	0.01.1.1
-Release:	22
+Release:	23
 Group:		System/Internationalization
 Source0:	http://ftp.gnu.org/gnu/aspell/dict/%{languagecode}/%{fname}-%{src_ver}.tar.bz2
-Url:		https://aspell.net/
+Url:		https://ftp.gnu.org/gnu/aspell/dict/
 License:	GPLv2
 BuildRequires:	autoconf
 BuildRequires:	automake
